@@ -1,0 +1,201 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  color: #222;
+  line-height: 1.5;
+  background: #fff;
+}
+
+/* Botões */
+.btn {
+  display: inline-block;
+  background: #000;
+  color: #fff;
+  padding: 0.7rem 1.5rem;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+.btn:hover {
+  opacity: 0.8;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 5%;
+  background: #fff;
+}
+header .logo {
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+header nav ul {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+}
+header nav a {
+  text-decoration: none;
+  color: #222;
+  font-weight: 600;
+}
+
+/* Hero */
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  padding: 3rem 5%;
+}
+.hero h1 {
+  font-size: 3rem;
+  font-weight: 800;
+}
+.hero h1 span {
+  background: #fcd94f;
+  padding: 0 5px;
+}
+.hero p {
+  margin: 1rem 0;
+}
+
+/* Brands */
+.brands {
+  display: flex;
+  justify-content: space-around;
+  padding: 2rem 5%;
+  background: #fcd94f;
+}
+.brands img {
+  height: 40px;
+  object-fit: contain;
+}
+
+/* Cards Section */
+.new-arrivals, .favourites {
+  padding: 3rem 5%;
+}
+.new-arrivals h2, .favourites h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+.new-arrivals h2 span, .favourites h2 span {
+  background: #fcd94f;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+.cards img {
+  width: 100%;
+  border-radius: 8px;
+}
+.cards h3 {
+  margin-top: 1rem;
+  font-size: 1.2rem;
+}
+
+/* Promo */
+.promo {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #fcd94f;
+  align-items: center;
+  padding: 3rem 5%;
+}
+.promo h2 {
+  font-size: 2.5rem;
+  font-weight: 800;
+}
+.promo h2 span {
+  display: block;
+}
+.promo img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+/* App Section */
+.app {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  padding: 3rem 5%;
+}
+.app-buttons img {
+  height: 50px;
+  margin-right: 1rem;
+}
+
+/* Newsletter */
+.newsletter {
+  background: #fcd94f;
+  text-align: center;
+  padding: 3rem 5%;
+}
+.newsletter h2 {
+  margin-bottom: 1rem;
+}
+.newsletter form {
+  margin-top: 1rem;
+}
+.newsletter input {
+  padding: 0.7rem;
+  width: 250px;
+  border: none;
+  border-radius: 5px;
+}
+.newsletter button {
+  padding: 0.7rem 1.2rem;
+  border: none;
+  border-radius: 5px;
+  background: #000;
+  color: #fff;
+  font-weight: 600;
+}
+
+/* Footer */
+footer {
+  background: #000;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  padding: 3rem 5%;
+}
+footer h3 {
+  margin-bottom: 1rem;
+}
+footer ul {
+  list-style: none;
+}
+footer a {
+  text-decoration: none;
+  color: #fff;
+}
+.socials img {
+  height: 30px;
+  margin-right: 10px;
+}
+
+/* Responsividade */
+@media (max-width: 720px) {
+  .hero, .promo, .app {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  footer {
+    flex-direction: column;
+    text-align: center;
+  }
+}
